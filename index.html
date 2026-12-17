@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gayathri Devi T</title>
+<meta name="claude:search" content="A personal portfolio and blog for an electronics and communication engineering student who builds embedded systems, IoT projects and Unity games. Visitors read about education, skills, workshops, hardware projects and games, watch gameplay videos and read short project blog posts. Blackish grey charcoal theme with circuit-board traces, a square yellow-framed photo and light grey sections, like a developer portfolio or resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f4f5,#121214);
+--ink:light-dark(#18181b,#ededf0);
+--soft:light-dark(#55565e,#a8a9b1);
+--blue:light-dark(#1f2024,#1a1b1f);
+--blue2:light-dark(#2f3036,#d6d7dc);
+--trace:#4a4c55;
+--sun:#ffc93c;
+--card:light-dark(#e9e9ec,#1d1e22);
+--line:light-dark(#d6d6db,#2c2d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:28px}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;border-bottom:1px solid rgba(255,255,255,.15)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:0 max(5vw,16px);max-width:none}
+nav b{font-family:"Space Grotesk";font-size:19px;white-space:nowrap;padding:16px 0}
+nav .scroll{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .scroll a{flex:none;text-decoration:none;padding:12px 12px;border-radius:8px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav .scroll a:hover{background:rgba(255,255,255,.14)}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding-top:clamp(36px,6vw,80px)}
+.hero svg.pcb{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .top{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
+.hero .role{font-size:clamp(18px,2vw,22px);margin:18px 0 18px;font-weight:600;color:#fff}
+.hero p.lead{color:#dcdde2;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid #fff}
+.btn.solid{background:var(--sun);border-color:var(--sun);color:#111113}
+.btn svg{width:18px;height:18px}
+.chip{position:relative;justify-self:center;width:min(100%,380px);padding:22px;background:#111113;border-radius:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.chip::before,.chip::after{content:"";position:absolute;top:18%;bottom:18%;width:14px;background:repeating-linear-gradient(to bottom,#d9a441 0 8px,transparent 8px 22px)}
+.chip::before{left:-14px}.chip::after{right:-14px}
+.chip img{border-radius:12px;border:5px solid var(--sun);width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:50% 20%}
+.chip span{display:flex;justify-content:space-between;color:#a0a1aa;font:500 13px "Space Grotesk";margin-top:12px}
+.facts{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);margin-top:clamp(40px,6vw,80px);border-top:1px solid rgba(255,255,255,.18)}
+.facts div{background:var(--blue);padding:20px 4px 24px}
+.facts strong{display:block;font:700 clamp(28px,4vw,42px)/1 "Space Grotesk";color:var(--sun)}
+.facts small{font-size:14px;color:#cfd0d6}
+
+/* sections */
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.edu{border-left:4px solid var(--blue2);padding:4px 0 4px 20px;margin-bottom:26px}
+.edu small{color:var(--soft);font-weight:600}
+.edu .big{font:700 30px "Space Grotesk";color:var(--blue2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 22px}
+.tags span{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.tags.lang span{background:var(--blue);color:#fff;border-color:var(--blue)}
+.lbl{font-weight:600;color:var(--soft);font-size:15px}
+.alt{background:var(--card)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps article{background:var(--bg);border-radius:16px;padding:24px;border:1px solid var(--line)}
+.steps .d{display:inline-block;background:var(--sun);color:#111113;font-weight:700;font-size:14px;padding:3px 12px;border-radius:999px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.cards article{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.cards svg.ic{width:44px;height:44px;color:var(--blue2)}
+.cards .kit{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.cards .kit span{font-size:13px;background:var(--card);padding:3px 10px;border-radius:6px}
+.cards a.code{font-weight:600;color:var(--blue2);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.cards a.code:hover{text-decoration:underline}
+
+/* games */
+.games{background:#111113;color:#ededf0}
+.games h2{color:#fff}
+.gl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:auto auto;gap:22px}
+.gl figure{margin:0;background:#202126;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.gl figure video{background:#000;width:100%;object-fit:contain;flex:1}
+.gl figcaption{padding:18px 22px 22px}
+.gl figcaption p{color:#bdbec6;margin:6px 0 0}
+.gl .tall{grid-row:span 2}
+.gl .tall video{aspect-ratio:auto;max-height:560px;object-position:top}
+.gl .wide video{aspect-ratio:864/384}
+
+/* blog */
+.posts{display:grid;gap:18px}
+.post{border-top:2px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:24px}
+.post .meta{color:var(--soft);font-size:14px;font-weight:600}
+.post .meta b{display:inline-block;background:var(--blue);color:#fff;padding:2px 10px;border-radius:6px;margin-bottom:8px}
+.post h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:10px}
+.post details summary{cursor:pointer;font-weight:600;color:var(--blue2);min-height:44px;display:inline-flex;align-items:center;list-style:none}
+.post details summary::-webkit-details-marker{display:none}
+.post details summary::after{content:" +";white-space:pre}
+.post details[open] summary::after{content:" \2212"}
+.post details div{padding-top:6px}
+
+/* contact */
+.contact{background:var(--sun);color:#111113}
+.contact h2{font-size:clamp(36px,6vw,64px)}
+.cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:10px}
+.cl a{background:#111113;color:#fff;text-decoration:none;border-radius:14px;padding:18px 20px;min-height:44px}
+.cl a small{display:block;color:var(--sun);font-weight:600;font-size:14px}
+.cl a span{overflow-wrap:anywhere;font-weight:600}
+footer{background:#111113;color:#9a9ba3;font-size:14px;padding:22px max(5vw,16px);text-align:center}
+
+@media(max-width:860px){
+.hero .top,.grid2,.gl{grid-template-columns:minmax(0,1fr)}
+.chip{width:min(70%,270px);margin-bottom:8px}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:minmax(0,1fr)}
+.gl .tall{grid-row:auto}
+.gl .tall video{max-height:420px}
+.cl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.post{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media(max-width:520px){nav b{display:none}nav .scroll{margin-left:0}.cl{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="wrap">
+<b>Gayathri Devi T</b>
+<div class="scroll">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#projects">Projects</a><a href="#games">Games</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<header class="hero band" id="about">
+<svg class="pcb" aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 700">
+<g fill="none" stroke="var(--trace)" stroke-width="3" opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 90H220l40 40H520"/><path d="M0 160H160l60 60v120l40 40H420"/><path d="M1200 60H980l-50 50H760"/>
+<path d="M1200 140H1040l-40 40v200l40 40h160"/><path d="M640 0v70l40 40h120"/><path d="M0 520H120l50-50h180l40 40H560"/>
+<path d="M1200 560H1010l-60 60H700"/><path d="M300 700V620l40-40h160"/><path d="M880 700v-70l-40-40H760"/>
+<path d="M520 130v90l-30 30"/>
+</g>
+<g fill="var(--trace)" opacity=".75">
+<circle cx="520" cy="130" r="7"/><circle cx="420" cy="380" r="7"/><circle cx="760" cy="110" r="7"/><circle cx="800" cy="110" r="7"/>
+<circle cx="560" cy="510" r="7"/><circle cx="700" cy="620" r="7"/><circle cx="500" cy="580" r="7"/><circle cx="760" cy="590" r="7"/><circle cx="490" cy="250" r="7"/>
+</g>
+</svg>
+<div class="wrap top">
+<div>
+<h1>Gayathri Devi T</h1>
+<div class="role">Electronics and Communication Engineering student</div>
+<p class="lead" id="abstract">I am an Electronics and Communication Engineering student who builds across hardware and software, and I’m now growing into game development with C# and Unity. I’m adaptable, enjoy solving problems with a team, and am looking for an opportunity to learn and contribute.</p>
+<div class="btns">
+<a class="btn solid" href="#projects">See my projects</a>
+<a class="btn" href="https://github.com/gayathridevi1403" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/gayathridevi-thangam-200a1128b" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+</div>
+</div>
+<div class="chip">
+<img src="img/photo.jpg" alt="Portrait of Gayathri Devi T" width="420" height="447">
+<span><i>ECE · KCT</i><i>2023–2027</i></span>
+</div>
+</div>
+<div class="wrap facts">
+<div><strong>8.11</strong><small>CGPA, B.E. ECE</small></div>
+<div><strong>5</strong><small>Hardware and IoT projects</small></div>
+<div><strong>3</strong><small>Unity games built</small></div>
+<div><strong>3</strong><small>Workshops completed</small></div>
+</div>
+</header>
+
+<section class="band" id="skills">
+<div class="wrap grid2">
+<div>
+<h2>Education</h2>
+<div class="edu"><small>2023–2027 · Kumaraguru College of Technology</small><h3>B.E. Electronics and Communication Engineering</h3><div class="big">CGPA 8.11</div></div>
+<div class="edu"><small>2022–2023 · Kamaraj Matriculation School, Kovilpatti</small><h3>Higher secondary</h3><div class="big">95.3%</div></div>
+</div>
+<div>
+<h2>Skills</h2>
+<div class="lbl">Languages</div>
+<div class="tags lang"><span>C#</span><span>C++</span><span>C</span><span>Embedded C</span><span>Python</span></div>
+<div class="lbl">Tools</div>
+<div class="tags"><span>Unity</span><span>Arduino IDE</span></div>
+<div class="lbl">Strengths</div>
+<div class="tags"><span>Creative thinking</span><span>Problem solving</span><span>Teamwork</span><span>Patient listening</span><span>Quick decisions</span></div>
+<div class="lbl">Spoken</div>
+<div class="tags"><span>Tamil (native)</span><span>English (fluent)</span><span>Hindi (intermediate)</span></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="training">
+<div class="wrap">
+<h2>Internships and workshops</h2>
+<div class="steps">
+<article><span class="d">7 days · offline</span><h3>Unity game development workshop</h3><p>Developed two games in Unity: a Flappy Bird game and a first-person shooter.</p></article>
+<article><span class="d">5 days · offline</span><h3>Embedded C, Codebind Technologies</h3><p>Learned to program in the Arduino IDE and built beginner projects, which drew me towards circuit design and embedded systems.</p></article>
+<article><span class="d">1 day · offline</span><h3>System on Chip (SoC) workshop</h3><p>Attended a one-day workshop on System on Chip.</p></article>
+</div>
+</div>
+</section>
+
+<section class="band" id="projects">
+<div class="wrap">
+<h2>Projects</h2>
+<div class="cards" id="pl"></div>
+</div>
+</section>
+
+<section class="band games" id="games">
+<div class="wrap">
+<h2>Games</h2>
+<div class="gl">
+<figure class="wide"><video controls playsinline preload="metadata" poster="img/button-panic.jpg" src="img/button-panic.mp4" aria-label="Button Panic gameplay video" width="864" height="384"></video><figcaption><h3>2D mini game: Button Panic</h3><p>A fast-paced game built in Unity with C#. I implemented the game logic, timer, scoring system and UI interactions.</p></figcaption></figure>
+<figure class="tall"><video controls playsinline preload="metadata" poster="img/flappy.jpg" src="img/flappy.mp4" aria-label="Flappy Bird gameplay video" width="368" height="800"></video><figcaption><h3>Flappy Bird</h3><p>Built in Unity during a game development workshop. Also made as an Android app.</p></figcaption></figure>
+<figure class="wide"><video controls playsinline preload="metadata" poster="img/fps.jpg" src="img/fps.mp4" aria-label="First-person shooter gameplay video" width="640" height="308"></video><figcaption><h3>First-person shooter</h3><p>Built in Unity during a game development workshop.</p></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="blog">
+<div class="wrap">
+<h2>Blog</h2>
+<div class="posts" id="bl"></div>
+</div>
+</section>
+
+<section class="band contact" id="contact">
+<div class="wrap">
+<h2>Let’s work together</h2>
+<p>I’m looking for internships and opportunities in embedded systems, IoT and game development.</p>
+<div class="cl">
+<a href="mailto:gayathridevikvp@gmail.com"><small>Email</small><span>gayathridevikvp@gmail.com</span></a>
+<a href="tel:+918825679133"><small>Phone</small><span>+91 88256 79133</span></a>
+<a href="https://www.linkedin.com/in/gayathridevi-thangam-200a1128b" target="_blank" rel="noopener"><small>LinkedIn</small><span>gayathridevi-thangam</span></a>
+<a href="https://github.com/gayathridevi1403" target="_blank" rel="noopener"><small>GitHub</small><span>gayathridevi1403</span></a>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Gayathri Devi T · Electronics and Communication Engineering, Kumaraguru College of Technology</footer>
+
+<script>
+{
+const ic={
+car:'<path d="M6 34h36M10 34l4-12h20l4 12M14 22l3-6h14l3 6"/><circle cx="14" cy="36" r="4"/><circle cx="34" cy="36" r="4"/><path d="M36 8a6 6 0 0 1 6 6M36 3a11 11 0 0 1 11 11"/>',
+lock:'<rect x="10" y="20" width="28" height="22" rx="4"/><path d="M16 20v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="3"/>',
+voice:'<path d="M8 18v12M14 12v24M20 20v8M28 8v32M34 16v16M40 21v6"/>',
+bot:'<rect x="9" y="14" width="30" height="24" rx="6"/><path d="M24 6v8M17 26h.01M31 26h.01M18 32h12"/>',
+home:'<path d="M6 24 24 8l18 16M11 20v20h26V20"/><path d="M20 40V29h8v11"/>'
+};
+const projects=[
+{i:'car',t:'Remote car',d:'A three-wheel chassis programmed in Embedded C, with an ultrasonic sensor and motor driver, controlled over Bluetooth.',k:['Embedded C','Ultrasonic sensor','Motor driver','Bluetooth']},
+{i:'lock',t:'Door lock system',d:'Uses RFID to detect entry and exit, reports to the main user and sends a notification through Blynk.',k:['RFID','Blynk','IoT']},
+{i:'voice',t:'Voice translator',d:'Built with an ESP32, MQTT, VoiceRSS and a speaker.',k:['ESP32','MQTT','VoiceRSS'],u:'https://github.com/gayathridevi1403/voice-translator'},
+{i:'bot',t:'Mini voice assistant',d:'An IoT project that answers text sent from a phone.',k:['IoT','Mobile'],u:'https://github.com/gayathridevi1403/voice-assistant'},
+{i:'home',t:'Home automation',d:'Fan, light and TV connected and operated from a mobile.',k:['IoT','Mobile control'],u:'https://github.com/gayathridevi1403/home-automation'}
+];
+document.getElementById('pl').innerHTML=projects.map(p=>`<article><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[p.i]}</svg><h3>${p.t}</h3><p>${p.d}</p><div class="kit">${p.k.map(x=>`<span>${x}</span>`).join('')}</div>${p.u?`<a class="code" href="${p.u}" target="_blank" rel="noopener">View code on GitHub →</a>`:''}</article>`).join('');
+
+const posts=[
+{c:'Game dev',t:'Making Button Panic, my first solo Unity game',s:'Button Panic is a fast-paced 2D mini game I built in Unity with C#.',b:['I wanted to build a complete game on my own, from the first screen to the last score. Button Panic is the result: a fast-paced 2D game made in Unity with C#.','I wrote the game logic, the countdown timer, the scoring system and all of the UI interactions, including the Play, About and Exit menu. Getting the timer and score to stay in step with the player’s actions was the part that taught me the most about how Unity scripts and scenes work together.']},
+{c:'Embedded',t:'Building a Bluetooth remote car',s:'A three-wheel chassis, an ultrasonic sensor and a motor driver, all in Embedded C.',b:['This project brought together the parts of electronics I enjoy most. The car runs on a three-wheel chassis, with a motor driver to power the wheels and an ultrasonic sensor to measure distance.','I programmed it in Embedded C and control it over Bluetooth. Wiring the sensor, driver and Bluetooth module together, then making them all work from one program, was good practice in reading datasheets and debugging hardware step by step.']},
+{c:'IoT',t:'An RFID door lock that tells you who came in',s:'RFID for entry and exit, with notifications through Blynk.',b:['My door lock system uses RFID to detect entry and exit. Each time someone comes or goes, it reports to the main user and sends a notification through Blynk.','The project showed me how a small embedded device can become part of a connected system, where the hardware does the sensing and a phone app keeps the owner informed.']},
+{c:'Workshop',t:'What a week of Unity taught me',s:'Two games in seven days: a Flappy Bird game and a first-person shooter.',b:['During a seven-day offline Unity game development workshop I built two games: a Flappy Bird game and a first-person shooter. I later also made the Flappy Bird game as an Android app.','Building a 2D game and a 3D game back to back gave me a feel for both sides of Unity, and it is what started me on the path to game development with C#.']},
+{c:'Learning',t:'From Arduino to embedded systems',s:'How a five-day Embedded C workshop changed what I want to build.',b:['At a five-day Embedded C workshop with Codebind Technologies, I learned to program in the Arduino IDE and built my first beginner projects.','Seeing code turn into something physical drew me towards circuit design and embedded systems. Many of my later projects, from the remote car to home automation, grew out of that week. I followed it with a one-day workshop on System on Chip (SoC).']}
+];
+document.getElementById('bl').innerHTML=posts.map(p=>`<article class="post"><div class="meta"><b>${p.c}</b></div><div><h3>${p.t}</h3><p>${p.s}</p><details><summary>Read the post</summary><div>${p.b.map(x=>`<p>${x}</p>`).join('')}</div></details></div></article>`).join('');
+}
+</script>
+</body>
+</html>
